@@ -2,7 +2,7 @@
 
 ![Comparison](https://github.com/QinnShou/win11-oled-black-titlebar/blob/main/github%20demo%20title.jpg) 
 
-(I have no idea why the icon vanished)
+Note: As of 24H2 the active title bar color cannot be changed; it will reset on restart.
 
 A registry tweak for Windows 11 that makes title bars pure black, helping to reduce OLED screen burn-in, especially for fullscreen programs and apps. A gray variant is also included for aesthetic preferences.
 Note that Windows 11 does not allow changing of inactive window's title bar color through settings. Applying registry fix is the only way to change.
